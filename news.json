@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-11-29T14:59:47.011960+00:00",
+  "generatedAt": "2026-11-30T18:16:47.142098+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 4,
+  "imagesResolved": 3,
   "articles": [
+    {
+      "title": "Associate, Malaria Analytics and Surveillance",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWVGQ2FFX0hDYkJEa1dhX2FLM0dOQkZKMnQwLVFkSFZmd01jN0pCYlJJYmxFcVdGT3F6eTU1ODVjWDV2Z0Q5WFc1MmZVTWJjeS1fRjFNLU9FblQybW9aSTN0TUpKUW9XYWp4cm9OVDhndmx4SU9HbkMxbzFYdnNQeTVPdzhNUQ?oc=5",
+      "source": "Devex",
+      "pubDate": "2026-11-30T16:50:42+00:00",
+      "image": null
+    },
     {
       "title": "Gavi set to restore malaria vaccine funding for countries",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFM0YzdvT25icGFkdENJU3FsY0ZmUG1YN2ZwWlplTjE1bmYyaG1FNzF6SUl5U3RPVkFnRFQyMDlDR1NZUThVOHJPa29LVkctWjB0MzM0RVdERXFkMXVLMXpKZ2FFdURMcWRaX2VPd290LTEwZTVnSGJOVjRfV2JPTUhqTXJZUG1kM1B1UHYtVVVleENiRVI5RDFwT3AxUm9EOGVoUDhqeHlRWWxOREx6emRlVjR2RWhLRF9BcUlTVQ?oc=5",
@@ -54,11 +61,11 @@
       "image": null
     },
     {
-      "title": "Climate change threatens malaria elimination in the Asia Pacific",
-      "link": "https://www.nature.com/articles/s41591-026-04722-x",
-      "source": "Nature Malaria",
-      "pubDate": "2026-10-30T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04722-x/MediaObjects/41591_2026_4722_Fig1_HTML.png"
+      "title": "Guinea Ecuatorial amplía su ambicioso plan para la eliminación de la malaria",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNelBhbWJmOHIxT21MLVJ0eU9xVVlmWHVYUDZmXzR6WVVLanZKUmVTSkxhRjRIa0o1dU01czdUMzhrRHNnYUk2Q3pIZUROUkpCT1RoT0syZUY1SE5DUVc0Zl93cGFKMHVRbmktUVFXNVRidXlPSkh2bm1oVmQ0YWdhdG9sd3VIb3ZxY2RJemoyUEpHVXdCX3ViZ0RxRjdXeWR1QU9KZ0Y5T3FsbEpKOTBnUkRzMVdfR203TlJpb0o0SGR2T3JfQlhmUS1jUVl2bGM?oc=5",
+      "source": "AP News",
+      "pubDate": "2026-11-01T07:00:00+00:00",
+      "image": null
     },
     {
       "title": "WHO guidelines for malaria",
@@ -79,13 +86,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTRYLURLRTA2cGFvRW9SWEVvMGpnNWNpR2gxVEJ5U0xUOWRRR19kaW56S2d4cmRNdEFIbWZBX0ZSTmU2cTlmeXZUOEdqZ2VpbjIyeWR1NnZsWnNYeDAxZndweHJzMnVLbFJLUjRhT2p1dkUzVzVhc1k3Z0wyUkt0WTNFWXlSN1BUNUtHd2RRMWw3Qm9uSHg1RjA1MUJGYkxfd3Qwa3R2NUROU3AtU3NEV1o2NExiQQ?oc=5",
       "source": "WHO | Regional Office for Africa",
       "pubDate": "2026-08-31T02:27:58+00:00",
-      "image": null
-    },
-    {
-      "title": "Nigeria Launches the Malaria and Lymphatic Filariasis Co-implementation Guidelines",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlRncGhTd3hPV3VwWjJiZ1ZJdnQ1S0IyUzYzdTVXWWVsdjRnbFFGMVVsMWdhLXVjQ3VxeC1OOFdqTFo4bF9mNG9lMlNIRGY5RWJjXzdTVXVWN3pFMXk0LWE5YVFqYmFWMG9HWVR4dzZuQjVKR1FsOUhiNWtlNnJmRjEzd3NuTk1yMlB1Y0toeGgtdGQtMmNKekIxeHpTRlJ1Zl96X1VtNU82TVJDc2tVQ3dOOGJFQTFJMHNBOVc0ODNmNWtR?oc=5",
-      "source": "WHO | Regional Office for Africa",
-      "pubDate": "2026-08-27T20:57:27+00:00",
       "image": null
     }
   ]
