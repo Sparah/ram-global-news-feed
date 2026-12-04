@@ -1,15 +1,29 @@
 {
-  "generatedAt": "2026-12-03T06:09:14.731585+00:00",
+  "generatedAt": "2026-12-04T14:16:49.406115+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 5,
+  "imagesResolved": 4,
   "articles": [
     {
-      "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
-      "link": "https://medicalxpress.com/news/2026-12-malaria-drug-common-sexually-transmitted.html",
+      "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
+      "link": "https://medicalxpress.com/news/2026-12-pet-apes-gabon-malaria-humans.html",
       "source": "MedicalXpress Infectious Diseases",
-      "pubDate": "2026-12-02T14:20:06-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pregnant-women-chat-on.jpg"
+      "pubDate": "2026-12-03T15:10:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
+    },
+    {
+      "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific",
+      "link": "https://medicalxpress.com/news/2026-12-climate-threatens-decades-malaria-asia.html",
+      "source": "MedicalXpress Infectious Diseases",
+      "pubDate": "2026-12-03T10:00:22-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
+    },
+    {
+      "title": "Gavi set to restore malaria vaccine funding for countries",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFM0YzdvT25icGFkdENJU3FsY0ZmUG1YN2ZwWlplTjE1bmYyaG1FNzF6SUl5U3RPVkFnRFQyMDlDR1NZUThVOHJPa29LVkctWjB0MzM0RVdERXFkMXVLMXpKZ2FFdURMcWRaX2VPd290LTEwZTVnSGJOVjRfV2JPTUhqTXJZUG1kM1B1UHYtVVVleENiRVI5RDFwT3AxUm9EOGVoUDhqeHlRWWxOREx6emRlVjR2RWhLRF9BcUlTVQ?oc=5",
+      "source": "Reuters",
+      "pubDate": "2026-11-27T07:32:00+00:00",
+      "image": null
     },
     {
       "title": "Malaria antibody protects infants but lowers immune response to R21 vaccine, trial finds",
@@ -33,13 +47,6 @@
       "image": null
     },
     {
-      "title": "Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection",
-      "link": "https://medicalxpress.com/news/2026-11-seasonal-mass-vaccination-r21-malaria.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-11-19T18:30:01-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria.jpg"
-    },
-    {
       "title": "Estimating malaria burden in sub-Saharan Africa under intervention disruption using satellite-derived representations",
       "link": "https://www.nature.com/articles/s41467-026-79054-y",
       "source": "Nature Malaria",
@@ -61,20 +68,6 @@
       "image": null
     },
     {
-      "title": "Climate change threatens malaria elimination in the Asia Pacific",
-      "link": "https://www.nature.com/articles/s41591-026-04722-x",
-      "source": "Nature Malaria",
-      "pubDate": "2026-10-30T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04722-x/MediaObjects/41591_2026_4722_Fig1_HTML.png"
-    },
-    {
-      "title": "WHO guidelines for malaria",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYXQtMzlXbXhtRlRqVmxXNDY0dkRrUVpTVUZLRkJNSVl6Q2xQWEZXdTZwZjBxeG5mTnhYYVZ4UzQ1cWFnT2ItNnZZTU9XOGRYSGVkVzhVQjRESVZzNHRSbERsSGxRUDBjdnJhTGYzTQ?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-09-10T07:00:00+00:00",
-      "image": null
-    },
-    {
       "title": "A bigger killer than AIDS, malaria and tuberculosis combined",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1NEdVduLWhCMi14cVdrWWMxTFA0QjdDdF9HR1o1VXZ1ekF4a01NSkJ4UHpHTDUyWm1OeWhtZ0Y1QkptdEZUMldjZHp0Y0VPd1M5ZVJtUU9zSXhVRXh4ZWNaRkgzendJbVdMaXR3d1VHZzYyZ0pNc2dXZ3RLbmFybzFiQXJIbl93SnhaQ0JNelVmSUpoeUtiWkZLMV9kcm05QzMzejNn?oc=5",
       "source": "WHO | Regional Office for Africa",
@@ -86,6 +79,13 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTRYLURLRTA2cGFvRW9SWEVvMGpnNWNpR2gxVEJ5U0xUOWRRR19kaW56S2d4cmRNdEFIbWZBX0ZSTmU2cTlmeXZUOEdqZ2VpbjIyeWR1NnZsWnNYeDAxZndweHJzMnVLbFJLUjRhT2p1dkUzVzVhc1k3Z0wyUkt0WTNFWXlSN1BUNUtHd2RRMWw3Qm9uSHg1RjA1MUJGYkxfd3Qwa3R2NUROU3AtU3NEV1o2NExiQQ?oc=5",
       "source": "WHO | Regional Office for Africa",
       "pubDate": "2026-08-31T02:27:58+00:00",
+      "image": null
+    },
+    {
+      "title": "Guiding principles for prioritizing malaria interventions in resource-constrained country contexts to achieve maximum impact, 2nd ed.",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZ3k3bnNRVFZaY3Q2M0VtbkRTV2xsU3YySXZPMmRONVV0MWs4UXJOWFA0cDVNc05sRVVIb1lHVUtjbEZQTi1HT19ydDJraWlrdFpNZFc4cDdtdw?oc=5",
+      "source": "World Health Organization (WHO)",
+      "pubDate": "2026-07-30T07:00:00+00:00",
       "image": null
     }
   ]
