@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T15:11:08.151218+00:00",
+  "generatedAt": "2026-12-07T18:21:55.817413+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 5,
+  "imagesResolved": 6,
   "articles": [
     {
       "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
@@ -54,6 +54,13 @@
       "image": null
     },
     {
+      "title": "Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection",
+      "link": "https://medicalxpress.com/news/2026-11-seasonal-mass-vaccination-r21-malaria.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-11-19T18:30:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria.jpg"
+    },
+    {
       "title": "Estimating malaria burden in sub-Saharan Africa under intervention disruption using satellite-derived representations",
       "link": "https://www.nature.com/articles/s41467-026-79054-y",
       "source": "Nature Malaria",
@@ -65,13 +72,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KaFVCSTdVX19yd196RTJxNVdobmxvNGRzdVhCOFFkTkNlYlZVNVNzUkN1UW96dWNta1NuUFk0cG9ZblZaSy1BbzlUZG1nOWdYVWc5b1dTbFBJUF9sNVhfX25rQUp2dkt1V29iWmtPN3lCSUZS?oc=5",
       "source": "World Health Organization (WHO)",
       "pubDate": "2026-11-17T08:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "WHO guidelines for malaria, 10 September 2026",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTllzc3ZHZmRNMjFVRE4yMEhFemNoLTJmTU1tZVBnWmIySlVheWJjd21VYm5SUGx1VUNMRnlfVDFoNy1RNzZIdmdqQUtVSU9hNFQ5S3hBQ1EtblNBRlFLeDhfaVdjVV90ZUpzck9lUVZUcDdTUzNmMjJSN0V3eXBKeGtsYjJjX285aHBLaVJ1WFlEU0kzYndV?oc=5",
-      "source": "WHO IRIS Repository",
-      "pubDate": "2026-09-10T07:00:00+00:00",
       "image": null
     },
     {
