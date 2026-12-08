@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T18:21:55.817413+00:00",
+  "generatedAt": "2026-12-08T17:37:11.496959+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 6,
+  "imagesResolved": 7,
   "articles": [
     {
       "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
@@ -21,7 +21,7 @@
     {
       "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
       "link": "https://medicalxpress.com/news/2026-12-malaria-drug-common-sexually-transmitted.html",
-      "source": "MedicalXpress Infectious Diseases",
+      "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-02T14:20:06-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/pregnant-women-chat-on.jpg"
     },
@@ -69,23 +69,23 @@
     },
     {
       "title": "Job Description - Consultant - Country Support Malaria Specialist (2605022)",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KaFVCSTdVX19yd196RTJxNVdobmxvNGRzdVhCOFFkTkNlYlZVNVNzUkN1UW96dWNta1NuUFk0cG9ZblZaSy1BbzlUZG1nOWdYVWc5b1dTbFBJUF9sNVhfX25rQUp2dkt1V29iWmtPN3lCSUZS?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2akF1MFlmNVJYQThOTGNGZy0zN2xQcXloRkNWUW12NjlOQ2hUdzBaOGZpQ0R0d2RWdkt3RURLSk9Oa1BVblhXZVIyZ2p2dndPZW1Ob1RfeU0xVi1Nb09QVUZzU1Zlc0tMQmowR2g0Z1FDOWVlaTAxVDZIRWtNcTg?oc=5",
       "source": "World Health Organization (WHO)",
       "pubDate": "2026-11-17T08:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Climate change threatens malaria elimination in the Asia Pacific",
+      "link": "https://www.nature.com/articles/s41591-026-04722-x",
+      "source": "Nature Malaria",
+      "pubDate": "2026-10-30T00:00:00+00:00",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04722-x/MediaObjects/41591_2026_4722_Fig1_HTML.png"
     },
     {
       "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTdaYS1yaHFodUNqZjRqWHJaQndSMFR6WWttS1hrQWcxOXNyaDRqNWVjdnVQQ281VGVTZXkxOWlNQ3VYZHZTZDYzTUxIaGswRmxVTjFEUzdZUFhlQ0tETXJ4ck8waldOQXZfdGNEb3ZHRFVCazh1N1hiWlZRRUJCb1VBWFVSRS1SbzBIQS04YXFGc25YNG9jUU5mMnNpTU1Id0daNERXam1GX0F6T2VvNk5ac2kza3dQRVB0NUxzaExSb1pLb09McHRNNEk?oc=5",
       "source": "WHO | Regional Office for Africa",
       "pubDate": "2026-07-14T15:49:30+00:00",
-      "image": null
-    },
-    {
-      "title": "Malaria Know More: What Reaching Refugees and Displaced Populations Means for Malaria Elimination",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1Q4VXY4ZTNqX01OSDBSb2Y3MlItY1Q1a1FTS1VacWJGYXZMTXJGTFN2bUxJaFl1YnhtSWZFcEpaX0t5NlRVUFFaNGtoMjZjeHdVUEZzUW1mS283N3BnTFBmV1MzU1U1R2N0Y20zV2xmcXNJTWVLaDdVVU9oV08zWjJ2UGNJMHNuX1JGM3R3YzBnVzJOczlDNFFReHVQWGRkVWRWNlRYcEtRNmhybkdmWFAzdGt3UU1YUzhqQ1Bpb2ZRZXZVT1BDWVMzV2I?oc=5",
-      "source": "Malaria No More",
-      "pubDate": "2026-06-18T07:00:00+00:00",
       "image": null
     }
   ]
