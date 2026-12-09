@@ -1,20 +1,48 @@
 {
-  "generatedAt": "2026-12-08T17:37:11.496959+00:00",
+  "generatedAt": "2026-12-09T19:55:25.187229+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 7,
+  "imagesResolved": 4,
   "articles": [
+    {
+      "title": "Fact sheet about malaria",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5",
+      "source": "World Health Organization (WHO)",
+      "pubDate": "2026-12-09T18:19:09+00:00",
+      "image": null
+    },
+    {
+      "title": "World malaria report 2026",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VVXpvNEhoYmZXNVVmaGg1WDNFZXZaYXlkaFVIb2h2dzhmZjJoMFBZOV9iV0RycHhxd3RGQi1jMWVtbjMyUWNDdHhkSFl2TnprUS1BellSU2ZVT0poUzNfdlRpMA?oc=5",
+      "source": "World Health Organization (WHO)",
+      "pubDate": "2026-12-09T09:13:15+00:00",
+      "image": null
+    },
+    {
+      "title": "Malaria gains under pressure as disease changes and progress slows",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEUwT1A2ZmtfbGxVTFU4MmNDVEdKQnVWY0FmdVkzOEJwOHRnd3BwZkk4UzAyeGgwVFVVbklISW1RNmZ4Z0FVVTZuY2xYQ2Q4UWhyMDN2Tm1ZZVRaSTBTWjlZaldFM0JnNHo1WGdzRElVdjRSSXR3RlEtSk1hOUVBRHg5MGtFZG5ZeDNHS1hvREM3eEFXWWdqMHBXWktHcjZyamN4dmxseEk3OFU?oc=5",
+      "source": "World Health Organization (WHO)",
+      "pubDate": "2026-12-09T09:13:15+00:00",
+      "image": null
+    },
+    {
+      "title": "Malaria deaths climb in 2025 as funding pressure looms, WHO says",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNXlkM3A4UHNqdjBucDE2aUQ4QThsRWNrYTZGMlFJRC1NY2FhX2h0VGtiMmFhaXFCaHJZWFRTRjVhY0F1STU0M09KTjF2RXhVTWVLWEw0QTl3ckswSkVTR3BRckVVVUIwSTZCTGpKQkFtZG56UnBiYThWZTRxQ1lQcXZaS04xYmlsQlZacHQ4T1Rkdk9ObGZZM1hWY25ZM0R5RENMVm1KeEhtckJrd2xvZENjbmpYdmtRekxrUmhNOVdnblBDZE5EYg?oc=5",
+      "source": "Reuters",
+      "pubDate": "2026-12-09T09:03:43+00:00",
+      "image": null
+    },
     {
       "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
       "link": "https://medicalxpress.com/news/2026-12-pet-apes-gabon-malaria-humans.html",
-      "source": "MedicalXpress Infectious Diseases",
+      "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-03T15:10:01-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
     },
     {
       "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific",
       "link": "https://medicalxpress.com/news/2026-12-climate-threatens-decades-malaria-asia.html",
-      "source": "MedicalXpress Infectious Diseases",
+      "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-03T10:00:22-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
     },
@@ -33,20 +61,6 @@
       "image": null
     },
     {
-      "title": "Malaria antibody protects infants but lowers immune response to R21 vaccine, trial finds",
-      "link": "https://medicalxpress.com/news/2026-11-malaria-antibody-infants-lowers-immune.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-11-20T09:40:26-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/kenya-baby.jpg"
-    },
-    {
-      "title": "Malaria vaccine shows 87% efficacy in clinical trial",
-      "link": "https://medicalxpress.com/news/2026-11-malaria-vaccine-efficacy-clinical-trial.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-11-20T09:20:25-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-1.jpg"
-    },
-    {
       "title": "var2csa transcription implicates variant surface antigen switching in cerebral malaria pathogenesis",
       "link": "https://www.nature.com/articles/s41467-026-78682-8",
       "source": "Nature Malaria",
@@ -54,24 +68,10 @@
       "image": null
     },
     {
-      "title": "Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection",
-      "link": "https://medicalxpress.com/news/2026-11-seasonal-mass-vaccination-r21-malaria.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-11-19T18:30:01-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria.jpg"
-    },
-    {
       "title": "Estimating malaria burden in sub-Saharan Africa under intervention disruption using satellite-derived representations",
       "link": "https://www.nature.com/articles/s41467-026-79054-y",
       "source": "Nature Malaria",
       "pubDate": "2026-11-19T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Job Description - Consultant - Country Support Malaria Specialist (2605022)",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2akF1MFlmNVJYQThOTGNGZy0zN2xQcXloRkNWUW12NjlOQ2hUdzBaOGZpQ0R0d2RWdkt3RURLSk9Oa1BVblhXZVIyZ2p2dndPZW1Ob1RfeU0xVi1Nb09QVUZzU1Zlc0tMQmowR2g0Z1FDOWVlaTAxVDZIRWtNcTg?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-11-17T08:00:00+00:00",
       "image": null
     },
     {
