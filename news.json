@@ -1,15 +1,29 @@
 {
-  "generatedAt": "2026-12-09T19:55:25.187229+00:00",
+  "generatedAt": "2026-12-10T21:56:18.184546+00:00",
   "stale": false,
   "count": 12,
   "imagesResolved": 4,
   "articles": [
     {
-      "title": "Fact sheet about malaria",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-09T18:19:09+00:00",
+      "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
+      "link": "https://www.nature.com/articles/s43856-026-02035-1",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-10T00:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
+      "link": "https://www.nature.com/articles/s41467-026-79849-z",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-10T00:00:00+00:00",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79849-z/MediaObjects/41467_2026_79849_Fig1_HTML.png"
+    },
+    {
+      "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0NmSTVvS3BpUEYzdHFyejg2LTAybTJtRFIwV2pTS0J1Tjl2QTB4dXZ5VkFycDE5S3NlQjhzOVBDeFpHN2Q4aEdjdFZhY1FCY0tlNi1EQ1ZMa0syQWFJcDl4MTU4YW9FR3NLSjUyOTFXLW5NdjRsRjdZajZtWlFvdDc3amRyMXVKU3NIS3Z0NW9LRldUNDhLbE5HbU9hUFJONHc?oc=5",
+      "source": "AP News",
+      "pubDate": "2026-12-09T16:40:17+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/africa-malaria.jpg"
     },
     {
       "title": "World malaria report 2026",
@@ -47,17 +61,17 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
     },
     {
-      "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
-      "link": "https://medicalxpress.com/news/2026-12-malaria-drug-common-sexually-transmitted.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-02T14:20:06-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pregnant-women-chat-on.jpg"
-    },
-    {
       "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
       "source": "ESPEN Portal",
       "pubDate": "2026-12-01T12:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "The UN supports improving data on malaria and HIV",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGFpOVF2b3R4ZU96R0Jyb1JxenVBY2p4SUZBN0Q3MGFNemY0dExYd280TjUzcjFpa1JKWVNiVzhyUE4yZWl3d05SSmxrSDIwMjd6RGEzdklEMlNoQnFkY3YyVDY4TXhqM0FqN1pYVHBJdHlZcUNpY0pxT3ZuMTgtWGhxZkhrT3FiSHhJcFpyT21QLWVHT2taTTBZTDg?oc=5",
+      "source": "WHO | Regional Office for Africa",
+      "pubDate": "2026-11-25T08:00:00+00:00",
       "image": null
     },
     {
@@ -66,20 +80,6 @@
       "source": "Nature Malaria",
       "pubDate": "2026-11-20T00:00:00+00:00",
       "image": null
-    },
-    {
-      "title": "Estimating malaria burden in sub-Saharan Africa under intervention disruption using satellite-derived representations",
-      "link": "https://www.nature.com/articles/s41467-026-79054-y",
-      "source": "Nature Malaria",
-      "pubDate": "2026-11-19T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Climate change threatens malaria elimination in the Asia Pacific",
-      "link": "https://www.nature.com/articles/s41591-026-04722-x",
-      "source": "Nature Malaria",
-      "pubDate": "2026-10-30T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04722-x/MediaObjects/41591_2026_4722_Fig1_HTML.png"
     },
     {
       "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
