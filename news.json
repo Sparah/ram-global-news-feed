@@ -1,9 +1,30 @@
 {
-  "generatedAt": "2026-12-10T21:56:18.184546+00:00",
+  "generatedAt": "2026-12-11T22:49:22.971150+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 4,
+  "imagesResolved": 5,
   "articles": [
+    {
+      "title": "Coefficient Giving pledges $3.5 billion through 2028, most of it to fight malaria",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlc4amlNaXBaUFZLanlpd1B6ZHFjVlNqZDFZcGJFS3RkYkMtbFNXMkUybnRMNDdqcWswZExFLXI3WXdEbTAxeGxESkdfektvVXhicml4cTlUQzBiNmNPTWo4RE83MHpkeENKUnF6VEhEZ0VhRmEtNnpVUnpwNnIteXAxMTA4ZTRtUjhmQkdEX3BXWjFzVXRfaTFKdzVaQ2c3SGxWTGlDRjM?oc=5",
+      "source": "AP News",
+      "pubDate": "2026-12-11T13:20:00+00:00",
+      "image": null
+    },
+    {
+      "title": "WHO warns 'fragile' progress against malaria could be lost",
+      "link": "https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html",
+      "source": "MedicalXpress Infectious Diseases",
+      "pubDate": "2026-12-10T20:40:04-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
+    },
+    {
+      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
+      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T18:30:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
+    },
     {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
       "link": "https://www.nature.com/articles/s43856-026-02035-1",
@@ -54,13 +75,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
     },
     {
-      "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific",
-      "link": "https://medicalxpress.com/news/2026-12-climate-threatens-decades-malaria-asia.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-03T10:00:22-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
-    },
-    {
       "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
       "source": "ESPEN Portal",
@@ -72,20 +86,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGFpOVF2b3R4ZU96R0Jyb1JxenVBY2p4SUZBN0Q3MGFNemY0dExYd280TjUzcjFpa1JKWVNiVzhyUE4yZWl3d05SSmxrSDIwMjd6RGEzdklEMlNoQnFkY3YyVDY4TXhqM0FqN1pYVHBJdHlZcUNpY0pxT3ZuMTgtWGhxZkhrT3FiSHhJcFpyT21QLWVHT2taTTBZTDg?oc=5",
       "source": "WHO | Regional Office for Africa",
       "pubDate": "2026-11-25T08:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "var2csa transcription implicates variant surface antigen switching in cerebral malaria pathogenesis",
-      "link": "https://www.nature.com/articles/s41467-026-78682-8",
-      "source": "Nature Malaria",
-      "pubDate": "2026-11-20T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTdaYS1yaHFodUNqZjRqWHJaQndSMFR6WWttS1hrQWcxOXNyaDRqNWVjdnVQQ281VGVTZXkxOWlNQ3VYZHZTZDYzTUxIaGswRmxVTjFEUzdZUFhlQ0tETXJ4ck8waldOQXZfdGNEb3ZHRFVCazh1N1hiWlZRRUJCb1VBWFVSRS1SbzBIQS04YXFGc25YNG9jUU5mMnNpTU1Id0daNERXam1GX0F6T2VvNk5ac2kza3dQRVB0NUxzaExSb1pLb09McHRNNEk?oc=5",
-      "source": "WHO | Regional Office for Africa",
-      "pubDate": "2026-07-14T15:49:30+00:00",
       "image": null
     }
   ]
