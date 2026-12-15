@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-13T20:52:27.317132+00:00",
+  "generatedAt": "2026-12-15T00:23:59.857633+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 4,
+  "imagesResolved": 5,
   "articles": [
+    {
+      "title": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
+      "link": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
+      "source": "MedicalXpress Infectious Diseases",
+      "pubDate": "2026-12-14T12:00:06-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/researchers-recommend-1.jpg"
+    },
     {
       "title": "SEVERE MALARIA AND GLUCOSE-6-PHOSPHATE-DEHYDROGENASE DEFICIENCY: A REAPPRAISAL OF THE MALARIA/G-6-P.D. HYPOTHESIS",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1lTdzdVcHAtOU1NcVZwN0ZITXdYMmJPb2RxUHpiV1ZJMlBlQ3hOeE4yTENSVHNtMHlKZXVLREk3VUk4MzBWbjYzWHFVU19yQXBMcHJIbU56TUZrU25tX0xReGlJT2xqdGR3cl9wb0NzNmNaTXB2bWVnakhIUmlqN1JPVmVtT1RHVFF2S1ZXZ2lqUF8xMkdUVDN3cGFUem8zbmhBQ1hwRVdJTnc?oc=5",
@@ -21,7 +28,7 @@
     {
       "title": "WHO warns 'fragile' progress against malaria could be lost",
       "link": "https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html",
-      "source": "MedicalXpress Infectious Diseases",
+      "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-10T20:40:04-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
     },
@@ -38,6 +45,13 @@
       "source": "Nature Malaria",
       "pubDate": "2026-12-10T00:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
+      "link": "https://www.nature.com/articles/s41467-026-79849-z",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-10T00:00:00+00:00",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79849-z/MediaObjects/41467_2026_79849_Fig1_HTML.png"
     },
     {
       "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
@@ -61,24 +75,10 @@
       "image": null
     },
     {
-      "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
-      "link": "https://medicalxpress.com/news/2026-12-pet-apes-gabon-malaria-humans.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-03T15:10:01-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
-    },
-    {
-      "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
-      "source": "ESPEN Portal",
-      "pubDate": "2026-12-01T12:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "The UN supports improving data on malaria and HIV",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGFpOVF2b3R4ZU96R0Jyb1JxenVBY2p4SUZBN0Q3MGFNemY0dExYd280TjUzcjFpa1JKWVNiVzhyUE4yZWl3d05SSmxrSDIwMjd6RGEzdklEMlNoQnFkY3YyVDY4TXhqM0FqN1pYVHBJdHlZcUNpY0pxT3ZuMTgtWGhxZkhrT3FiSHhJcFpyT21QLWVHT2taTTBZTDg?oc=5",
+      "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTdaYS1yaHFodUNqZjRqWHJaQndSMFR6WWttS1hrQWcxOXNyaDRqNWVjdnVQQ281VGVTZXkxOWlNQ3VYZHZTZDYzTUxIaGswRmxVTjFEUzdZUFhlQ0tETXJ4ck8waldOQXZfdGNEb3ZHRFVCazh1N1hiWlZRRUJCb1VBWFVSRS1SbzBIQS04YXFGc25YNG9jUU5mMnNpTU1Id0daNERXam1GX0F6T2VvNk5ac2kza3dQRVB0NUxzaExSb1pLb09McHRNNEk?oc=5",
       "source": "WHO | Regional Office for Africa",
-      "pubDate": "2026-11-25T08:00:00+00:00",
+      "pubDate": "2026-07-14T15:49:30+00:00",
       "image": null
     },
     {
