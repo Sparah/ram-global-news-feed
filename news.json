@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-16T16:40:25.811042+00:00",
+  "generatedAt": "2026-12-17T12:19:13.316545+00:00",
   "stale": false,
   "count": 12,
   "imagesResolved": 6,
   "articles": [
+    {
+      "title": "UN health agency certifies Bhutan malaria-free",
+      "link": "https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html",
+      "source": "MedicalXpress Infectious Diseases",
+      "pubDate": "2026-12-16T13:40:05-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
+    },
     {
       "title": "Bhutan certified malaria-free by WHO",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzdWMlZ1MFc2QTlHQXVyMHgwQ1ZlMVZITVB4dnRGZGlqVjc0LVNJQk1DaGdtZVVxNWxtaUQya1Iza3V4dEVPMXRrRnJTR2MxZ216Y3p0VXhibjlHR2twbzZCNDdKeXdVa0hxLUhaNkVxZ2NTU1NYbHpTZGNUYmYyRHVIRQ?oc=5",
@@ -17,13 +24,6 @@
       "source": "MedicalXpress Infectious Diseases",
       "pubDate": "2026-12-16T07:20:04-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-develop-new-7.jpg"
-    },
-    {
-      "title": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
-      "link": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
-      "source": "MedicalXpress Infectious Diseases",
-      "pubDate": "2026-12-14T12:00:06-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/researchers-recommend-1.jpg"
     },
     {
       "title": "SEVERE MALARIA AND GLUCOSE-6-PHOSPHATE-DEHYDROGENASE DEFICIENCY: A REAPPRAISAL OF THE MALARIA/G-6-P.D. HYPOTHESIS",
@@ -82,10 +82,10 @@
       "image": null
     },
     {
-      "title": "Malaria Know More: What Reaching Refugees and Displaced Populations Means for Malaria Elimination",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1Q4VXY4ZTNqX01OSDBSb2Y3MlItY1Q1a1FTS1VacWJGYXZMTXJGTFN2bUxJaFl1YnhtSWZFcEpaX0t5NlRVUFFaNGtoMjZjeHdVUEZzUW1mS283N3BnTFBmV1MzU1U1R2N0Y20zV2xmcXNJTWVLaDdVVU9oV08zWjJ2UGNJMHNuX1JGM3R3YzBnVzJOczlDNFFReHVQWGRkVWRWNlRYcEtRNmhybkdmWFAzdGt3UU1YUzhqQ1Bpb2ZRZXZVT1BDWVMzV2I?oc=5",
-      "source": "Malaria No More",
-      "pubDate": "2026-06-18T07:00:00+00:00",
+      "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTdaYS1yaHFodUNqZjRqWHJaQndSMFR6WWttS1hrQWcxOXNyaDRqNWVjdnVQQ281VGVTZXkxOWlNQ3VYZHZTZDYzTUxIaGswRmxVTjFEUzdZUFhlQ0tETXJ4ck8waldOQXZfdGNEb3ZHRFVCazh1N1hiWlZRRUJCb1VBWFVSRS1SbzBIQS04YXFGc25YNG9jUU5mMnNpTU1Id0daNERXam1GX0F6T2VvNk5ac2kza3dQRVB0NUxzaExSb1pLb09McHRNNEk?oc=5",
+      "source": "WHO | Regional Office for Africa",
+      "pubDate": "2026-07-14T15:49:30+00:00",
       "image": null
     }
   ]
