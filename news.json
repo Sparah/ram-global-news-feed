@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-17T12:19:13.316545+00:00",
+  "generatedAt": "2026-12-18T11:57:10.580754+00:00",
   "stale": false,
   "count": 12,
   "imagesResolved": 6,
   "articles": [
+    {
+      "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
+      "link": "https://www.nature.com/articles/s41467-026-80698-z",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-18T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa",
+      "link": "https://www.nature.com/articles/s43856-026-02024-4",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-18T00:00:00+00:00",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43856-026-02024-4/MediaObjects/43856_2026_2024_Fig1_HTML.png"
+    },
     {
       "title": "UN health agency certifies Bhutan malaria-free",
       "link": "https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html",
@@ -26,6 +40,13 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-develop-new-7.jpg"
     },
     {
+      "title": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
+      "link": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-14T12:00:06-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/researchers-recommend-1.jpg"
+    },
+    {
       "title": "SEVERE MALARIA AND GLUCOSE-6-PHOSPHATE-DEHYDROGENASE DEFICIENCY: A REAPPRAISAL OF THE MALARIA/G-6-P.D. HYPOTHESIS",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1lTdzdVcHAtOU1NcVZwN0ZITXdYMmJPb2RxUHpiV1ZJMlBlQ3hOeE4yTENSVHNtMHlKZXVLREk3VUk4MzBWbjYzWHFVU19yQXBMcHJIbU56TUZrU25tX0xReGlJT2xqdGR3cl9wb0NzNmNaTXB2bWVnakhIUmlqN1JPVmVtT1RHVFF2S1ZXZ2lqUF8xMkdUVDN3cGFUem8zbmhBQ1hwRVdJTnc?oc=5",
       "source": "The Lancet",
@@ -40,25 +61,11 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
     },
     {
-      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
-      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-10T18:30:01-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
-    },
-    {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
       "link": "https://www.nature.com/articles/s43856-026-02035-1",
       "source": "Nature Malaria",
       "pubDate": "2026-12-10T00:00:00+00:00",
       "image": null
-    },
-    {
-      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
-      "link": "https://www.nature.com/articles/s41467-026-79849-z",
-      "source": "Nature Malaria",
-      "pubDate": "2026-12-10T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79849-z/MediaObjects/41467_2026_79849_Fig1_HTML.png"
     },
     {
       "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
@@ -68,17 +75,10 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/africa-malaria.jpg"
     },
     {
-      "title": "World malaria report 2026",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VVXpvNEhoYmZXNVVmaGg1WDNFZXZaYXlkaFVIb2h2dzhmZjJoMFBZOV9iV0RycHhxd3RGQi1jMWVtbjMyUWNDdHhkSFl2TnprUS1BellSU2ZVT0poUzNfdlRpMA?oc=5",
+      "title": "Fact sheet about malaria",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5",
       "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-09T09:13:15+00:00",
-      "image": null
-    },
-    {
-      "title": "Nigeria Launches the Malaria and Lymphatic Filariasis Co-implementation Guidelines",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YX1IwTkVrdzNqNU1sZUZ2a3FvM3RPUzZJcXRmcmh0VDk4XzJHeHZTVmVaQXY4UmxPNF9QUW9QajdiWGdhcFp3Ulo4RG1sSFRLUnVwdFVWdVN4VDV2TERBUllSNFQ?oc=5",
-      "source": "WHO | Regional Office for Africa",
-      "pubDate": "2026-11-25T08:00:00+00:00",
+      "pubDate": "2026-12-09T08:00:00+00:00",
       "image": null
     },
     {
