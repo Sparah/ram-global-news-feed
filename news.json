@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T11:27:45.353077+00:00",
+  "generatedAt": "2026-12-20T11:35:52.235053+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 5,
+  "imagesResolved": 6,
   "articles": [
     {
       "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
@@ -61,17 +61,17 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
     },
     {
+      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
+      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T18:30:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
+    },
+    {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
       "link": "https://www.nature.com/articles/s43856-026-02035-1",
       "source": "Nature Malaria",
       "pubDate": "2026-12-10T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Fact sheet about malaria",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-09T08:00:00+00:00",
       "image": null
     },
     {
