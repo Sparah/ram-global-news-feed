@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T11:35:52.235053+00:00",
+  "generatedAt": "2026-12-21T14:09:01.787431+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 6,
+  "imagesResolved": 4,
   "articles": [
     {
       "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
@@ -35,7 +35,7 @@
     {
       "title": "Scientists develop new method to detect fake antimalarial medications",
       "link": "https://medicalxpress.com/news/2026-12-scientists-method-fake-antimalarial-medications.html",
-      "source": "MedicalXpress Infectious Diseases",
+      "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-16T07:20:04-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-develop-new-7.jpg"
     },
@@ -45,27 +45,6 @@
       "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-14T12:00:06-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/researchers-recommend-1.jpg"
-    },
-    {
-      "title": "SEVERE MALARIA AND GLUCOSE-6-PHOSPHATE-DEHYDROGENASE DEFICIENCY: A REAPPRAISAL OF THE MALARIA/G-6-P.D. HYPOTHESIS",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1lTdzdVcHAtOU1NcVZwN0ZITXdYMmJPb2RxUHpiV1ZJMlBlQ3hOeE4yTENSVHNtMHlKZXVLREk3VUk4MzBWbjYzWHFVU19yQXBMcHJIbU56TUZrU25tX0xReGlJT2xqdGR3cl9wb0NzNmNaTXB2bWVnakhIUmlqN1JPVmVtT1RHVFF2S1ZXZ2lqUF8xMkdUVDN3cGFUem8zbmhBQ1hwRVdJTnc?oc=5",
-      "source": "The Lancet",
-      "pubDate": "2026-12-13T07:07:12+00:00",
-      "image": null
-    },
-    {
-      "title": "WHO warns 'fragile' progress against malaria could be lost",
-      "link": "https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-10T20:40:04-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
-    },
-    {
-      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
-      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
-      "source": "MedicalXpress Malaria Search",
-      "pubDate": "2026-12-10T18:30:01-05:00",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
     },
     {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
@@ -79,6 +58,27 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VVXpvNEhoYmZXNVVmaGg1WDNFZXZaYXlkaFVIb2h2dzhmZjJoMFBZOV9iV0RycHhxd3RGQi1jMWVtbjMyUWNDdHhkSFl2TnprUS1BellSU2ZVT0poUzNfdlRpMA?oc=5",
       "source": "World Health Organization (WHO)",
       "pubDate": "2026-12-09T08:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Fact sheet about malaria",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkQ1FJUzEyY0JCRjEteVZfQjM0ZzNtdG5fZEJVeXZTcnJ6cFQ3ckV0Y0tpalBPd0tKWGt2cm5OdG54bng5Sm04UExwalZfdU0wa2pGdTBNaXZxNkRXRFpsdV94N0ZtcXc?oc=5",
+      "source": "World Health Organization (WHO)",
+      "pubDate": "2026-12-09T08:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
+      "source": "ESPEN Portal",
+      "pubDate": "2026-12-01T12:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "WHO guidelines for malaria, 10 September 2026",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTllzc3ZHZmRNMjFVRE4yMEhFemNoLTJmTU1tZVBnWmIySlVheWJjd21VYm5SUGx1VUNMRnlfVDFoNy1RNzZIdmdqQUtVSU9hNFQ5S3hBQ1EtblNBRlFLeDhfaVdjVV90ZUpzck9lUVZUcDdTUzNmMjJSN0V3eXBKeGtsYjJjX285aHBLaVJ1WFlEU0kzYndV?oc=5",
+      "source": "WHO IRIS Repository",
+      "pubDate": "2026-09-10T07:00:00+00:00",
       "image": null
     },
     {
