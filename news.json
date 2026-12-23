@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T13:26:51.578520+00:00",
+  "generatedAt": "2026-12-23T13:03:22.440505+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 4,
+  "imagesResolved": 6,
   "articles": [
     {
       "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
@@ -54,11 +54,25 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/researchers-recommend-1.jpg"
     },
     {
+      "title": "WHO warns 'fragile' progress against malaria could be lost",
+      "link": "https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T20:40:04-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
+    },
+    {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
       "link": "https://www.nature.com/articles/s43856-026-02035-1",
       "source": "Nature Malaria",
       "pubDate": "2026-12-10T00:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
+      "link": "https://www.nature.com/articles/s41467-026-79849-z",
+      "source": "Nature Malaria",
+      "pubDate": "2026-12-10T00:00:00+00:00",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79849-z/MediaObjects/41467_2026_79849_Fig1_HTML.png"
     },
     {
       "title": "Fact sheet about malaria",
@@ -68,24 +82,10 @@
       "image": null
     },
     {
-      "title": "World malaria report 2026",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VVXpvNEhoYmZXNVVmaGg1WDNFZXZaYXlkaFVIb2h2dzhmZjJoMFBZOV9iV0RycHhxd3RGQi1jMWVtbjMyUWNDdHhkSFl2TnprUS1BellSU2ZVT0poUzNfdlRpMA?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-09T08:00:00+00:00",
-      "image": null
-    },
-    {
       "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
       "source": "ESPEN Portal",
       "pubDate": "2026-12-01T12:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "WHO guidelines for malaria, 10 September 2026",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTllzc3ZHZmRNMjFVRE4yMEhFemNoLTJmTU1tZVBnWmIySlVheWJjd21VYm5SUGx1VUNMRnlfVDFoNy1RNzZIdmdqQUtVSU9hNFQ5S3hBQ1EtblNBRlFLeDhfaVdjVV90ZUpzck9lUVZUcDdTUzNmMjJSN0V3eXBKeGtsYjJjX285aHBLaVJ1WFlEU0kzYndV?oc=5",
-      "source": "WHO IRIS Repository",
-      "pubDate": "2026-09-10T07:00:00+00:00",
       "image": null
     }
   ]
