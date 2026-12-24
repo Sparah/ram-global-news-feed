@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T13:03:22.440505+00:00",
+  "generatedAt": "2026-12-24T13:10:45.949520+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 6,
+  "imagesResolved": 8,
   "articles": [
     {
       "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
@@ -10,20 +10,6 @@
       "source": "WHO | Regional Office for Africa",
       "pubDate": "2026-12-21T02:00:52+00:00",
       "image": null
-    },
-    {
-      "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
-      "link": "https://www.nature.com/articles/s41467-026-80698-z",
-      "source": "Nature Malaria",
-      "pubDate": "2026-12-18T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa",
-      "link": "https://www.nature.com/articles/s43856-026-02024-4",
-      "source": "Nature Malaria",
-      "pubDate": "2026-12-18T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43856-026-02024-4/MediaObjects/43856_2026_2024_Fig1_HTML.png"
     },
     {
       "title": "UN health agency certifies Bhutan malaria-free",
@@ -36,7 +22,7 @@
       "title": "Bhutan certified malaria-free by WHO",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzdWMlZ1MFc2QTlHQXVyMHgwQ1ZlMVZITVB4dnRGZGlqVjc0LVNJQk1DaGdtZVVxNWxtaUQya1Iza3V4dEVPMXRrRnJTR2MxZ216Y3p0VXhibjlHR2twbzZCNDdKeXdVa0hxLUhaNkVxZ2NTU1NYbHpTZGNUYmYyRHVIRQ?oc=5",
       "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-16T09:19:38+00:00",
+      "pubDate": "2026-12-16T08:00:00+00:00",
       "image": null
     },
     {
@@ -61,18 +47,18 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
     },
     {
-      "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
-      "link": "https://www.nature.com/articles/s43856-026-02035-1",
-      "source": "Nature Malaria",
-      "pubDate": "2026-12-10T00:00:00+00:00",
-      "image": null
+      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
+      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T18:30:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
     },
     {
-      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
-      "link": "https://www.nature.com/articles/s41467-026-79849-z",
-      "source": "Nature Malaria",
-      "pubDate": "2026-12-10T00:00:00+00:00",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79849-z/MediaObjects/41467_2026_79849_Fig1_HTML.png"
+      "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
+      "link": "https://medicalxpress.com/news/2026-12-malaria-cases-deaths-rose-funding.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T04:33:57-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/africa-malaria.jpg"
     },
     {
       "title": "Fact sheet about malaria",
@@ -80,6 +66,20 @@
       "source": "World Health Organization (WHO)",
       "pubDate": "2026-12-09T08:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Pet apes in Gabon may increase the risk of malaria spreading between humans and animals",
+      "link": "https://medicalxpress.com/news/2026-12-pet-apes-gabon-malaria-humans.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-03T15:10:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
+    },
+    {
+      "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific",
+      "link": "https://medicalxpress.com/news/2026-12-climate-threatens-decades-malaria-asia.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-03T10:00:22-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
     },
     {
       "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
