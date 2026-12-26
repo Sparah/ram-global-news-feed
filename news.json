@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T12:59:45.447549+00:00",
+  "generatedAt": "2026-12-26T12:22:08.861615+00:00",
   "stale": false,
   "count": 12,
-  "imagesResolved": 7,
+  "imagesResolved": 8,
   "articles": [
     {
       "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
@@ -17,13 +17,6 @@
       "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-16T13:40:05-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
-    },
-    {
-      "title": "Bhutan certified malaria-free by WHO",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzdWMlZ1MFc2QTlHQXVyMHgwQ1ZlMVZITVB4dnRGZGlqVjc0LVNJQk1DaGdtZVVxNWxtaUQya1Iza3V4dEVPMXRrRnJTR2MxZ216Y3p0VXhibjlHR2twbzZCNDdKeXdVa0hxLUhaNkVxZ2NTU1NYbHpTZGNUYmYyRHVIRQ?oc=5",
-      "source": "World Health Organization (WHO)",
-      "pubDate": "2026-12-16T08:00:00+00:00",
-      "image": null
     },
     {
       "title": "Scientists develop new method to detect fake antimalarial medications",
@@ -73,6 +66,13 @@
       "source": "MedicalXpress Malaria Search",
       "pubDate": "2026-12-03T15:10:01-05:00",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/pet-apes-in-gabon-may.jpg"
+    },
+    {
+      "title": "Climate change threatens decades of progress on malaria elimination in the Asia-Pacific",
+      "link": "https://medicalxpress.com/news/2026-12-climate-threatens-decades-malaria-asia.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-03T10:00:22-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/malaria-2.jpg"
     },
     {
       "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
