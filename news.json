@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-31T13:51:46.005698+00:00",
-  "stale": true,
+  "generatedAt": "2027-01-01T14:28:28.097007+00:00",
+  "stale": false,
   "count": 12,
-  "imagesResolved": 10,
+  "imagesResolved": 7,
   "articles": [
+    {
+      "title": "Botswana advances establishment of the end Malaria and Neglected Tropical Diseases Council",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zX2lCbHV0QjR6WjQ1U2hmZkQ2bmdCUVh0TWZESnVoQjAzY1JkU3QzS05jaXlOLXQ2cURqTkNKNk9xdTlfSFJzNk8xeExMZmNGUjNEMlNRblZIX2xnUDdvWVZyeVVqUQ?oc=5",
+      "source": "WHO | Regional Office for Africa",
+      "pubDate": "2026-12-25T04:38:28+00:00",
+      "image": null
+    },
     {
       "title": "A phosphorylation-dependent conformational switch in KAHRP controls knob formation and virulence in Plasmodium falciparum",
       "link": "https://www.nature.com/articles/s41467-026-81163-7",
@@ -54,6 +61,13 @@
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-chart-explaining-the.jpg"
     },
     {
+      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
+      "link": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
+      "source": "MedicalXpress Malaria Search",
+      "pubDate": "2026-12-10T18:30:01-05:00",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/scientists-establish-n-1.jpg"
+    },
+    {
       "title": "PvDBP gene amplification is associated with in vivo phenotypes indicative of immune evasion in Plasmodium vivax",
       "link": "https://www.nature.com/articles/s43856-026-02035-1",
       "source": "Nature Malaria",
@@ -61,32 +75,18 @@
       "image": null
     },
     {
-      "title": "Scientists discover tiny rocket engines inside malaria parasites",
-      "link": "https://www.sciencedaily.com/releases/2026/03/260318033111.htm",
-      "source": "ScienceDaily",
-      "pubDate": "2026-03-19T07:19:27-04:00",
-      "image": "https://www.sciencedaily.com/images/1920/aedes-aegypti-mosquito-sucking-blood-human-skin.webp"
+      "title": "ESPEN joins CPHIA 2026 discussion on protecting malaria and NTD gains from climate change",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU93U1V2LTJSd3RDWVRGLTlCSktNa0RiNXh1ajZzdHVMbS1WcDBYdnNjUnlFRFV4YURyMGZSQjYxc0xzdzlLU2liUzZQRVpMODByeElpd3czQ3FFRjV3S3dwOVJMVmZuQ1VoUFhhYjRaUnBrWHQ2eGxTbmdSVzRDRmhWWjYwQVpYMmRhaXJoaXZFTlN5SzQ5bEQya0VvSDFyd0QzeVBseUlOU1g1QkR1ejhLTVRnd3JxVndvZDlCYnFhZw?oc=5",
+      "source": "ESPEN Portal",
+      "pubDate": "2026-12-01T12:00:00+00:00",
+      "image": null
     },
     {
-      "title": "Scientists discover the protein that malaria parasites can’t live without",
-      "link": "https://www.sciencedaily.com/releases/2026/03/260304184221.htm",
-      "source": "ScienceDaily",
-      "pubDate": "2026-03-05T00:03:04-05:00",
-      "image": "https://www.sciencedaily.com/images/1920/dangerous-malaria-infected-mosquito-skin-bite.webp"
-    },
-    {
-      "title": "Ivermectin: The mosquito-killing pill that dropped malaria by 26%",
-      "link": "https://www.sciencedaily.com/releases/2025/07/250724232415.htm",
-      "source": "ScienceDaily",
-      "pubDate": "2025-07-26T12:09:34-04:00",
-      "image": "https://www.sciencedaily.com/images/1920/ivermectin-tablets.webp"
-    },
-    {
-      "title": "Bed-netting prototypes to target malaria-causing parasites",
-      "link": "https://www.sciencedaily.com/releases/2025/05/250521161112.htm",
-      "source": "ScienceDaily",
-      "pubDate": "2025-05-21T16:11:12-04:00",
-      "image": "https://www.sciencedaily.com/images/scidaily-icon.png"
+      "title": "The UN supports improving data on malaria and HIV",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGFpOVF2b3R4ZU96R0Jyb1JxenVBY2p4SUZBN0Q3MGFNemY0dExYd280TjUzcjFpa1JKWVNiVzhyUE4yZWl3d05SSmxrSDIwMjd6RGEzdklEMlNoQnFkY3YyVDY4TXhqM0FqN1pYVHBJdHlZcUNpY0pxT3ZuMTgtWGhxZkhrT3FiSHhJcFpyT21QLWVHT2taTTBZTDg?oc=5",
+      "source": "WHO | Regional Office for Africa",
+      "pubDate": "2026-09-04T08:59:54+00:00",
+      "image": null
     }
   ]
 }
